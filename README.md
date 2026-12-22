@@ -1,33 +1,51 @@
-# Политика конфиденциальности Talking Thermometer для iOS
+# Privacy_policy_sec
+Privacy Policy Application: Talking Thermometer Developer: Daniil Voloshin Effective date: 27.06.2025
 
-22 декабря 2026 года
+General Provisions This Privacy Policy governs the collection, use, storage and transfer of data received from users of the Talking Thermometer mobile application (hereinafter referred to as the "Application"), developed by individual developer Daniil Voloshin.
+By using the Application, you agree to the terms of this Policy. If you do not agree to these terms, please do not use the Application.
 
-Приложение работает без регистрации. Результаты измерений хранятся на вашем устройстве. Приложение не отправляет их разработчику или третьим лицам.
+Data Collection The Application does not collect or transfer personal data such as name, address, email address, location, device identifiers or other data that allows identifying the user.
+However, as part of its operation, the Application may process the following data necessary for its functionality:
 
-## Какие данные использует приложение
+Temperature data received from connected Bluetooth devices
 
-По Bluetooth приложение находит термометр WT50 и получает показания. Для подключения и проверки состояния прибора оно использует его идентификатор, серийный номер, уровень заряда и мощность сигнала.
+Time and date of measurements
 
-Приложение сохраняет температуру, дату и время измерения вместе с идентификатором прибора, чтобы показывать историю отдельно для каждого термометра.
+Bluetooth connection status and thermometer charge level
 
-## Как работает озвучивание
+Technical information about the device (e.g. iOS version, device model) — solely for troubleshooting and improving operation
 
-Системный синтезатор речи iOS произносит результат измерения и подсказки. Приложение не включает микрофон и не записывает голос. Если рядом есть другие люди, они могут услышать результат.
+Data usage All data received by the Application is used exclusively locally on the user's device and is used to:
+Display current and archived temperature
 
-## Кто имеет доступ к данным
+Plot measurement graphs
 
-Приложение не передаёт пользовательские данные на внешние серверы, не использует рекламные и аналитические сервисы и не отслеживает ваши действия в других приложениях или на сайтах.
+Set up alerts when permissible temperatures are exceeded
 
-В зависимости от настроек iOS данные могут попасть в резервную копию устройства. Управлять такими копиями можно отдельно в настройках резервного копирования.
+Predict body temperature in medical mode
 
-## Как отозвать разрешения и удалить данные
+Send data via email (at the user's initiative)
 
-В настройках iOS можно отключить для приложения доступ к Bluetooth. Без доступа к Bluetooth приложение не сможет получать новые показания. Сохранённая история останется на устройстве.
+The Application does not use data for analytics, advertising or marketing purposes.
 
-Локальные данные хранятся до их удаления или замены новыми записями. Чтобы стереть все данные приложения с устройства, выберите «Удалить приложение» в iOS. При сгрузке приложения данные сохраняются. Удаление приложения не очищает память самого термометра и ранее созданные резервные копии.
+Data storage and transfer The application:
+Does not transfer data to external servers or third parties
 
-## Контакты
+Does not use third-party SDKs (analysis, advertising, behavior tracking)
 
-С вопросами о конфиденциальности или удалении данных обращайтесь в ООО НПК «РЭЛСИБ» по адресу [support@relsib.com](mailto:support@relsib.com). Укажите название приложения. Прикладывать результаты измерений не нужно.
+Stores all data only on the user's device
 
-Если вы сами напишете в поддержку, компания получит ваш адрес электронной почты, текст письма и вложения для ответа на обращение. По этому же адресу можно запросить удаление переписки. У поддержки нет удалённого доступа к истории измерений на вашем устройстве.
+The user can delete the data at any time by deleting the application or clearing the measurement history in the settings.
+
+Security The application uses standard iOS security tools to ensure the security of user data. Access to Bluetooth devices is requested only with the explicit consent of the user.
+
+User rights You have the right:
+
+Not to provide any data (in this case, some of the application's functions may not be available)
+
+Delete the application and all locally stored data
+
+Contact the developer on issues related to privacy and data security
+
+Developer contacts If you have questions, suggestions or complaints related to this Privacy Policy, you can contact the developer by email:
+📧support@relsib.com
