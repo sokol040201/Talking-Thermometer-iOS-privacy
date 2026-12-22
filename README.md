@@ -1,4 +1,3 @@
-# Privacy_policy_sec
 Privacy Policy Application: Talking Thermometer Developer: Artem Sokolov Effective date: 27.06.2025
 
 General Provisions This Privacy Policy governs the collection, use, storage and transfer of data received from users of the Talking Thermometer mobile application (hereinafter referred to as the "Application"), developed by individual developer Artem Sokolov.
