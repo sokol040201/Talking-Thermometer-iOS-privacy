@@ -1,6 +1,6 @@
 Privacy Policy Application: Talking Thermometer Developer: LLC RPC Relsib Effective date: 27.06.2025
 
-General Provisions This Privacy Policy governs the collection, use, storage and transfer of data received from users of the Talking Thermometer mobile application (hereinafter referred to as the "Application"), developed by individual developer Artem Sokolov.
+General Provisions This Privacy Policy governs the collection, use, storage and transfer of data received from users of the Talking Thermometer mobile application (hereinafter referred to as the "Application"), developed by LLC RPC Relsib.
 By using the Application, you agree to the terms of this Policy. If you do not agree to these terms, please do not use the Application.
 
 Data Collection The Application does not collect or transfer personal data such as name, address, email address, location, device identifiers or other data that allows identifying the user.
